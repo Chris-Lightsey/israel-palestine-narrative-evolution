@@ -56,3 +56,13 @@ Outputs written to `results/`:
 | `baseline_confusion_matrix.csv` | Validation confusion matrix |
 | `baseline_top_terms.csv` | Highest-weight terms per class |
 | `baseline_settings.json` | Settings, versions, and split sizes |
+
+## Ethics
+
+All data are publicly available Reddit comments. No private information is collected, and Reddit usernames and account-level metadata are not used in the analysis.
+
+## References
+
+- H. J. Ali, A. Abrar, S. M. H. Hossain, and M. F. Mridha, "Social media polarization during conflict: Insights from an ideological stance dataset on Israel-Palestine Reddit comments," arXiv:2502.00414, 2025.
+- Asaniczka, "Daily public opinion on Israel-Palestine war," Kaggle, 2024, doi: 10.34740/KAGGLE/DSV/9832871.
+
