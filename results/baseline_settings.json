@@ -1,0 +1,39 @@
+{
+  "sklearn_version": "1.2.2",
+  "seed": 42,
+  "n_train": 6978,
+  "n_val": 1495,
+  "n_features_selected_model": 13964,
+  "best": {
+    "C": 1.0,
+    "ngram_range": "(1, 1)",
+    "min_df": 2
+  },
+  "grid": {
+    "C": [
+      "0.1",
+      "1",
+      "10",
+      "100"
+    ],
+    "ngram_range": [
+      "(1, 1)",
+      "(1, 2)"
+    ],
+    "min_df": [
+      "2",
+      "5"
+    ]
+  },
+  "class_weight": "balanced",
+  "penalty": "l2",
+  "solver": "lbfgs",
+  "multi_class": "multinomial",
+  "max_iter": 1000,
+  "tfidf_other": "scikit-learn defaults (lowercase=True, smooth_idf=True, sublinear_tf=False, norm='l2')",
+  "val_class_share": {
+    "Pro-Israel": 0.4274,
+    "Pro-Palestine": 0.3237,
+    "Neutral": 0.2488
+  }
+}

@@ -1,0 +1,2 @@
+model,C,ngram_range,min_df,accuracy,macro_precision,macro_recall,macro_f1,f1_Pro-Israel,f1_Pro-Palestine,f1_Neutral
+TF-IDF + multinomial logistic regression,1.0,"(1, 1)",2,0.6802675585284281,0.6690840415731868,0.670209557750345,0.6688636373713269,0.7361002349256068,0.6738197424892702,0.5966709346991038
