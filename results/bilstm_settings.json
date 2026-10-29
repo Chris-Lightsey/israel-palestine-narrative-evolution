@@ -1,0 +1,61 @@
+{
+  "environment": {
+    "python": "3.9.13",
+    "torch": "2.5.1+cu121",
+    "numpy": "1.26.4",
+    "pandas": "2.3.3",
+    "device": "cuda",
+    "platform": "Windows-10-10.0.19045-SP0",
+    "gpu": "NVIDIA GeForce RTX 2070",
+    "gpu_memory_gb": 8.59,
+    "cuda": "12.1",
+    "transformers": "4.26.1"
+  },
+  "seed": 42,
+  "fixed": {
+    "emb_dim": 100,
+    "max_len": 256,
+    "min_freq": 2,
+    "max_vocab": 30000,
+    "batch_size": 64,
+    "max_epochs": 15,
+    "patience": 3,
+    "clip": 1.0
+  },
+  "grid": {
+    "hidden": [
+      32,
+      64,
+      128
+    ],
+    "dropout": [
+      0.3,
+      0.5,
+      0.7
+    ],
+    "lr": [
+      0.001,
+      0.003
+    ]
+  },
+  "best": {
+    "hidden": 32,
+    "dropout": 0.5,
+    "lr": 0.003
+  },
+  "best_epoch": 11,
+  "n_train": 6978,
+  "n_val": 1495,
+  "vocab_size": 14929,
+  "n_parameters": 1527399,
+  "train_share_truncated": 0.1586,
+  "class_weights": {
+    "Pro-Israel": 0.7509999871253967,
+    "Pro-Palestine": 1.083899974822998,
+    "Neutral": 1.3406000137329102
+  },
+  "loss": "cross-entropy, balanced class weights",
+  "optimizer": "Adam",
+  "pretrained_embeddings": "none (random init, trainable)",
+  "tuning_seconds_total": 478.2
+}

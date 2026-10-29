@@ -1,0 +1,47 @@
+{
+  "environment": {
+    "python": "3.9.13",
+    "torch": "2.5.1+cu121",
+    "numpy": "1.26.4",
+    "pandas": "2.3.3",
+    "device": "cuda",
+    "platform": "Windows-10-10.0.19045-SP0",
+    "gpu": "NVIDIA GeForce RTX 2070",
+    "gpu_memory_gb": 8.59,
+    "cuda": "12.1",
+    "transformers": "4.26.1"
+  },
+  "seed": 42,
+  "fixed": {
+    "model_name": "distilbert-base-uncased",
+    "max_len": 256,
+    "batch_size": 16,
+    "epochs": 4,
+    "weight_decay": 0.01,
+    "warmup_frac": 0.1,
+    "clip": 1.0
+  },
+  "grid": {
+    "lr": [
+      2e-05,
+      3e-05,
+      5e-05
+    ]
+  },
+  "best": {
+    "lr": 3e-05
+  },
+  "best_epoch": 4,
+  "n_train": 6978,
+  "n_val": 1495,
+  "n_parameters": 66955779,
+  "train_share_truncated": 0.1738,
+  "class_weights": {
+    "Pro-Israel": 0.7509999871253967,
+    "Pro-Palestine": 1.083899974822998,
+    "Neutral": 1.3406000137329102
+  },
+  "loss": "cross-entropy, balanced class weights",
+  "optimizer": "AdamW, linear warmup then linear decay, fp16 mixed precision on GPU",
+  "tuning_seconds_total": 12626.0
+}
