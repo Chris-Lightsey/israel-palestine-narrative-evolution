@@ -1,0 +1,10 @@
+,,pred Pro-Israel,pred Pro-Palestine,pred Neutral
+Baseline,true Pro-Israel,70.4,11.8,17.8
+Baseline,true Pro-Palestine,18.5,64.1,17.4
+Baseline,true Neutral,17.8,21.9,60.3
+BiLSTM,true Pro-Israel,71.4,16.6,12.0
+BiLSTM,true Pro-Palestine,28.1,54.1,17.8
+BiLSTM,true Neutral,29.1,23.5,47.4
+DistilBERT,true Pro-Israel,76.0,11.4,12.5
+DistilBERT,true Pro-Palestine,17.3,71.3,11.4
+DistilBERT,true Neutral,19.0,15.8,65.2

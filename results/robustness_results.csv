@@ -1,0 +1,22 @@
+condition,model,macro_f1_mean,macro_f1_sd,n_runs,note
+Validation split,Baseline,0.6688636373713269,,1,single deterministic fit
+Test split,Baseline,0.6459188329130918,,1,single deterministic fit
+thread-grouped 5-fold CV,Baseline,0.6649605372545613,0.011056499834173925,5,SD over folds
+random 5-fold CV,Baseline,0.6649426330940468,0.007460603948780624,5,SD over folds
+"Test, short comments",Baseline,0.6955580799552431,,1,mean over seeds
+"Test, medium comments",Baseline,0.6330083724310981,,1,mean over seeds
+"Test, long comments",Baseline,0.6069635991407052,,1,mean over seeds
+Validation split,BiLSTM,0.615730419060598,0.019664634658457903,5,5 seeds
+Test split,BiLSTM,0.5775020385982733,0.0175214800482194,5,5 seeds
+thread-grouped 5-fold CV,BiLSTM,0.5876214788032088,0.01280665181688246,5,SD over folds
+random 5-fold CV,BiLSTM,0.5961946368572899,0.01235968500686739,5,SD over folds
+"Test, short comments",BiLSTM,0.6858166396344868,,1,mean over seeds
+"Test, medium comments",BiLSTM,0.5570855212379613,,1,mean over seeds
+"Test, long comments",BiLSTM,0.4738423181824648,,1,mean over seeds
+Validation split,DistilBERT,0.7288276158399194,0.006035409166141382,5,5 seeds
+Test split,DistilBERT,0.7074226708224186,0.008224190849387877,5,5 seeds
+thread-grouped 5-fold CV,DistilBERT,0.7159547294278819,0.0038170593933272586,5,SD over folds
+random 5-fold CV,DistilBERT,0.7139393292986906,0.017777632285403563,5,SD over folds
+"Test, short comments",DistilBERT,0.7725126996858466,,1,mean over seeds
+"Test, medium comments",DistilBERT,0.6871066811231166,,1,mean over seeds
+"Test, long comments",DistilBERT,0.6567328551328285,,1,mean over seeds
