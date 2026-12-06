@@ -1,0 +1,11 @@
+study,model,data,evaluation,runs,accuracy,macro_f1,macro_f1_definition,comparability_note
+This study,"DistilBERT-uncased, fine-tuned","Reddit comments, 9,969, 3 stances","Released test split (n=1,496)",Mean of 5 seeds,0.719,0.707,Per-class average of F1,Same data as [7]
+This study,TF-IDF + logistic regression,"Reddit comments, 9,969, 3 stances","Released test split (n=1,496)",1 deterministic fit,0.660,0.646,Per-class average of F1,Same data as [7]
+This study,BiLSTM,"Reddit comments, 9,969, 3 stances","Released test split (n=1,496)",Mean of 5 seeds,0.602,0.578,Per-class average of F1,Same data as [7]
+Ali et al. [7],"DistilBERT-uncased, fine-tuned","Reddit comments, 9,969, 3 stances",Split not named in Table 4,Single run,0.570,0.565,Harmonic mean of macro P and R,Texts cut at 700 characters; hyperparameters not reported
+Ali et al. [7],BiLSTM,"Reddit comments, 9,969, 3 stances",Split not named in Table 4,Single run,0.541,0.352,Harmonic mean of macro P and R,Texts cut at 700 characters; hyperparameters not reported
+Ali et al. [7],"Mixtral 8x7B, zero-shot","Reddit comments, 9,969, 3 stances",Split not named in Table 4,Single run,0.683,0.663,Harmonic mean of macro P and R,"Prompted LLM, no fine-tuning"
+Ali et al. [7],"Mixtral 8x7B, Scoring + Re2 prompting","Reddit comments, 9,969, 3 stances",Split not named,Single run,0.741,0.729,Harmonic mean of macro P and R,Proposed prompting method; best reported
+Al Shafi et al. [21],StanceMoE (BERT + mixture of experts),"X posts, 1,401, 3 actor stances",Official test split (n=211),10-fold CV ensemble,0.943,0.943,Macro-F1,"Different data, task is author-level stance; balanced classes"
+Al Shafi et al. [21],BERT,"X posts, 1,401, 3 actor stances",Official test split (n=211),-,0.901,0.899,Macro-F1,"Different data, task is author-level stance; balanced classes"
+Al Shafi et al. [21],Logistic regression,"X posts, 1,401, 3 actor stances",Official test split (n=211),-,0.813,0.812,Macro-F1,"Different data, task is author-level stance; balanced classes"

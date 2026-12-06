@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite them as below."
+title: "Israel-Palestine narrative evolution: code and results"
+authors:
+  - family-names: "Lightsey"
+    given-names: "Chris"
+    affiliation: "Mississippi State University"
+version: "v1.0-capstone"
+date-released: "2026-12-01"          # [set to the date of the release]
+repository-code: "https://github.com/Chris-Lightsey/israel-palestine-narrative-evolution"
+abstract: "Code, notebooks and result tables for a capstone study of how Pro-Israel and Pro-Palestine Reddit narratives changed during the first year of the 2023 Israel-Palestine conflict, and of how far a stance classifier carries over to a later period."
+keywords:
+  - stance classification
+  - topic modeling
+  - BERTopic
+  - Israel-Palestine conflict
+  - social media discourse
+license: "MIT"

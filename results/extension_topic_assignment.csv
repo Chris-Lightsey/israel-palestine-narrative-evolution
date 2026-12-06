@@ -1,0 +1,56 @@
+model | group,topic,n
+Pro-Israel | hand-labeled Pro-Israel,5,5
+Pro-Israel | hand-labeled Pro-Israel,7,4
+Pro-Israel | hand-labeled Pro-Israel,1,3
+Pro-Israel | hand-labeled Pro-Israel,6,3
+Pro-Israel | hand-labeled Pro-Israel,10,3
+Pro-Israel | hand-labeled Pro-Israel,9,2
+Pro-Israel | hand-labeled Pro-Israel,4,2
+Pro-Israel | hand-labeled Pro-Israel,2,2
+Pro-Israel | hand-labeled Pro-Israel,3,1
+Pro-Israel | hand-labeled Pro-Israel,8,1
+Pro-Israel | hand-labeled Pro-Israel,13,1
+"Pro-Israel | classifier-labeled Pro-Israel, among hand-labeled comments",6,2
+"Pro-Israel | classifier-labeled Pro-Israel, among hand-labeled comments",1,1
+"Pro-Israel | classifier-labeled Pro-Israel, among hand-labeled comments",2,1
+"Pro-Israel | classifier-labeled Pro-Israel, among hand-labeled comments",10,1
+"Pro-Israel | classifier-labeled Pro-Israel, among hand-labeled comments",8,1
+"Pro-Israel | classifier-labeled Pro-Israel, among hand-labeled comments",14,1
+"Pro-Israel | classifier-labeled Pro-Israel, all comments in the sample",6,2
+"Pro-Israel | classifier-labeled Pro-Israel, all comments in the sample",1,1
+"Pro-Israel | classifier-labeled Pro-Israel, all comments in the sample",2,1
+"Pro-Israel | classifier-labeled Pro-Israel, all comments in the sample",10,1
+"Pro-Israel | classifier-labeled Pro-Israel, all comments in the sample",8,1
+"Pro-Israel | classifier-labeled Pro-Israel, all comments in the sample",14,1
+Pro-Palestine | hand-labeled Pro-Palestine,0,6
+Pro-Palestine | hand-labeled Pro-Palestine,6,3
+Pro-Palestine | hand-labeled Pro-Palestine,4,2
+Pro-Palestine | hand-labeled Pro-Palestine,2,1
+Pro-Palestine | hand-labeled Pro-Palestine,5,1
+Pro-Palestine | hand-labeled Pro-Palestine,14,1
+Pro-Palestine | hand-labeled Pro-Palestine,9,1
+"Pro-Palestine | classifier-labeled Pro-Palestine, among hand-labeled comments",0,7
+"Pro-Palestine | classifier-labeled Pro-Palestine, among hand-labeled comments",6,4
+"Pro-Palestine | classifier-labeled Pro-Palestine, among hand-labeled comments",2,2
+"Pro-Palestine | classifier-labeled Pro-Palestine, among hand-labeled comments",1,2
+"Pro-Palestine | classifier-labeled Pro-Palestine, among hand-labeled comments",4,1
+"Pro-Palestine | classifier-labeled Pro-Palestine, among hand-labeled comments",5,1
+"Pro-Palestine | classifier-labeled Pro-Palestine, among hand-labeled comments",14,1
+"Pro-Palestine | classifier-labeled Pro-Palestine, among hand-labeled comments",7,1
+"Pro-Palestine | classifier-labeled Pro-Palestine, among hand-labeled comments",10,1
+"Pro-Palestine | classifier-labeled Pro-Palestine, among hand-labeled comments",9,1
+"Pro-Palestine | classifier-labeled Pro-Palestine, among hand-labeled comments",12,1
+"Pro-Palestine | classifier-labeled Pro-Palestine, all comments in the sample",0,7
+"Pro-Palestine | classifier-labeled Pro-Palestine, all comments in the sample",6,4
+"Pro-Palestine | classifier-labeled Pro-Palestine, all comments in the sample",2,2
+"Pro-Palestine | classifier-labeled Pro-Palestine, all comments in the sample",1,2
+"Pro-Palestine | classifier-labeled Pro-Palestine, all comments in the sample",11,1
+"Pro-Palestine | classifier-labeled Pro-Palestine, all comments in the sample",4,1
+"Pro-Palestine | classifier-labeled Pro-Palestine, all comments in the sample",5,1
+"Pro-Palestine | classifier-labeled Pro-Palestine, all comments in the sample",14,1
+"Pro-Palestine | classifier-labeled Pro-Palestine, all comments in the sample",8,1
+"Pro-Palestine | classifier-labeled Pro-Palestine, all comments in the sample",7,1
+"Pro-Palestine | classifier-labeled Pro-Palestine, all comments in the sample",10,1
+"Pro-Palestine | classifier-labeled Pro-Palestine, all comments in the sample",3,1
+"Pro-Palestine | classifier-labeled Pro-Palestine, all comments in the sample",9,1
+"Pro-Palestine | classifier-labeled Pro-Palestine, all comments in the sample",12,1

@@ -1,0 +1,181 @@
+model,method,class,rank,term,importance,n
+TF-IDF + logistic regression,logistic regression coefficient,Neutral,1,rafah,4.971748358809085,
+TF-IDF + logistic regression,logistic regression coefficient,Neutral,2,both,2.1435227200491145,
+TF-IDF + logistic regression,logistic regression coefficient,Neutral,3,egypt,2.0841195575681524,
+TF-IDF + logistic regression,logistic regression coefficient,Neutral,4,said,2.005532659962914,
+TF-IDF + logistic regression,logistic regression coefficient,Neutral,5,does,1.522284212969896,
+TF-IDF + logistic regression,logistic regression coefficient,Neutral,6,crossing,1.4785211517299832,
+TF-IDF + logistic regression,logistic regression coefficient,Neutral,7,or,1.3646481767975127,
+TF-IDF + logistic regression,logistic regression coefficient,Neutral,8,condemn,1.342624780102575,
+TF-IDF + logistic regression,logistic regression coefficient,Neutral,9,neither,1.3028724581603446,
+TF-IDF + logistic regression,logistic regression coefficient,Neutral,10,sides,1.217641620538646,
+TF-IDF + logistic regression,logistic regression coefficient,Neutral,11,someone,1.1920668920781576,
+TF-IDF + logistic regression,logistic regression coefficient,Neutral,12,think,1.1704240191109256,
+TF-IDF + logistic regression,logistic regression coefficient,Neutral,13,us,1.137836523257297,
+TF-IDF + logistic regression,logistic regression coefficient,Neutral,14,either,1.1185755690286452,
+TF-IDF + logistic regression,logistic regression coefficient,Neutral,15,hezbollah,1.0932614477155815,
+TF-IDF + logistic regression,logistic regression coefficient,Neutral,16,in,1.0902789704853622,
+TF-IDF + logistic regression,logistic regression coefficient,Neutral,17,2024,1.0874195969428495,
+TF-IDF + logistic regression,logistic regression coefficient,Neutral,18,reports,1.039654294331244,
+TF-IDF + logistic regression,logistic regression coefficient,Neutral,19,title,1.0392420677053444,
+TF-IDF + logistic regression,logistic regression coefficient,Neutral,20,states,1.0364155312170231,
+TF-IDF + logistic regression,logistic regression coefficient,Neutral,21,x200b,1.0290575243785818,
+TF-IDF + logistic regression,logistic regression coefficient,Neutral,22,not,0.9870213213680692,
+TF-IDF + logistic regression,logistic regression coefficient,Neutral,23,question,0.9715450762339422,
+TF-IDF + logistic regression,logistic regression coefficient,Neutral,24,conflict,0.9707500161846428,
+TF-IDF + logistic regression,logistic regression coefficient,Neutral,25,https,0.9693527134158668,
+TF-IDF + logistic regression,logistic regression coefficient,Neutral,26,says,0.9571910407159906,
+TF-IDF + logistic regression,logistic regression coefficient,Neutral,27,tries,0.9454032282312907,
+TF-IDF + logistic regression,logistic regression coefficient,Neutral,28,meeting,0.9216373360211568,
+TF-IDF + logistic regression,logistic regression coefficient,Neutral,29,seems,0.9156472530462948,
+TF-IDF + logistic regression,logistic regression coefficient,Neutral,30,guy,0.9149283373789088,
+TF-IDF + logistic regression,logistic regression coefficient,Pro-Israel,1,hamas,6.76588270018313,
+TF-IDF + logistic regression,logistic regression coefficient,Pro-Israel,2,israel,2.5122293634510746,
+TF-IDF + logistic regression,logistic regression coefficient,Pro-Israel,3,terrorists,2.344612282941732,
+TF-IDF + logistic regression,logistic regression coefficient,Pro-Israel,4,rockets,2.1503967065765064,
+TF-IDF + logistic regression,logistic regression coefficient,Pro-Israel,5,hostages,1.466730653600692,
+TF-IDF + logistic regression,logistic regression coefficient,Pro-Israel,6,raped,1.3694308830966306,
+TF-IDF + logistic regression,logistic regression coefficient,Pro-Israel,7,citizens,1.3596506183994226,
+TF-IDF + logistic regression,logistic regression coefficient,Pro-Israel,8,should,1.3488568099757574,
+TF-IDF + logistic regression,logistic regression coefficient,Pro-Israel,9,idf,1.337991844967591,
+TF-IDF + logistic regression,logistic regression coefficient,Pro-Israel,10,jews,1.31276191537105,
+TF-IDF + logistic regression,logistic regression coefficient,Pro-Israel,11,arab,1.2820055885544448,
+TF-IDF + logistic regression,logistic regression coefficient,Pro-Israel,12,hide,1.2271717726156737,
+TF-IDF + logistic regression,logistic regression coefficient,Pro-Israel,13,war,1.1642934891237693,
+TF-IDF + logistic regression,logistic regression coefficient,Pro-Israel,14,civilian,1.1465439450542223,
+TF-IDF + logistic regression,logistic regression coefficient,Pro-Israel,15,jew,1.1327818569861583,
+TF-IDF + logistic regression,logistic regression coefficient,Pro-Israel,16,your,1.1140842227957084,
+TF-IDF + logistic regression,logistic regression coefficient,Pro-Israel,17,rocket,1.080959108091323,
+TF-IDF + logistic regression,logistic regression coefficient,Pro-Israel,18,civilians,1.0795800965011146,
+TF-IDF + logistic regression,logistic regression coefficient,Pro-Israel,19,themselves,1.052233504903798,
+TF-IDF + logistic regression,logistic regression coefficient,Pro-Israel,20,organization,1.033508105275074,
+TF-IDF + logistic regression,logistic regression coefficient,Pro-Israel,21,casualties,1.020340687564357,
+TF-IDF + logistic regression,logistic regression coefficient,Pro-Israel,22,stay,1.0034557464002756,
+TF-IDF + logistic regression,logistic regression coefficient,Pro-Israel,23,iranian,0.9983186780394288,
+TF-IDF + logistic regression,logistic regression coefficient,Pro-Israel,24,their,0.9912307373111672,
+TF-IDF + logistic regression,logistic regression coefficient,Pro-Israel,25,kidnapped,0.9869070793360578,
+TF-IDF + logistic regression,logistic regression coefficient,Pro-Israel,26,it,0.9857538727173027,
+TF-IDF + logistic regression,logistic regression coefficient,Pro-Israel,27,means,0.984406598276648,
+TF-IDF + logistic regression,logistic regression coefficient,Pro-Israel,28,terror,0.9711596917312068,
+TF-IDF + logistic regression,logistic regression coefficient,Pro-Israel,29,captured,0.9671407269064458,
+TF-IDF + logistic regression,logistic regression coefficient,Pro-Israel,30,operation,0.9636098040272032,
+TF-IDF + logistic regression,logistic regression coefficient,Pro-Palestine,1,zionist,6.368062109843381,
+TF-IDF + logistic regression,logistic regression coefficient,Pro-Palestine,2,bombed,2.293621432023759,
+TF-IDF + logistic regression,logistic regression coefficient,Pro-Palestine,3,freepalestine,2.2768571967648987,
+TF-IDF + logistic regression,logistic regression coefficient,Pro-Palestine,4,palestine,2.177703961129704,
+TF-IDF + logistic regression,logistic regression coefficient,Pro-Palestine,5,israeli,2.138191853586032,
+TF-IDF + logistic regression,logistic regression coefficient,Pro-Palestine,6,bombing,2.1087421663052752,
+TF-IDF + logistic regression,logistic regression coefficient,Pro-Palestine,7,israel,2.1053386345279623,
+TF-IDF + logistic regression,logistic regression coefficient,Pro-Palestine,8,netanyahu,2.072170717230776,
+TF-IDF + logistic regression,logistic regression coefficient,Pro-Palestine,9,occupation,2.050522282628272,
+TF-IDF + logistic regression,logistic regression coefficient,Pro-Palestine,10,genocide,1.885063971489065,
+TF-IDF + logistic regression,logistic regression coefficient,Pro-Palestine,11,palestinians,1.8501903117987093,
+TF-IDF + logistic regression,logistic regression coefficient,Pro-Palestine,12,children,1.8267386066051556,
+TF-IDF + logistic regression,logistic regression coefficient,Pro-Palestine,13,iof,1.8031878912724792,
+TF-IDF + logistic regression,logistic regression coefficient,Pro-Palestine,14,free,1.7039017620926702,
+TF-IDF + logistic regression,logistic regression coefficient,Pro-Palestine,15,zionists,1.687093604132474,
+TF-IDF + logistic regression,logistic regression coefficient,Pro-Palestine,16,idf,1.5929842220583972,
+TF-IDF + logistic regression,logistic regression coefficient,Pro-Palestine,17,even,1.53450283843599,
+TF-IDF + logistic regression,logistic regression coefficient,Pro-Palestine,18,bomb,1.47758686221325,
+TF-IDF + logistic regression,logistic regression coefficient,Pro-Palestine,19,killing,1.4722867716333572,
+TF-IDF + logistic regression,logistic regression coefficient,Pro-Palestine,20,water,1.4663872549769534,
+TF-IDF + logistic regression,logistic regression coefficient,Pro-Palestine,21,killed,1.435496738678652,
+TF-IDF + logistic regression,logistic regression coefficient,Pro-Palestine,22,excuse,1.4189388613855416,
+TF-IDF + logistic regression,logistic regression coefficient,Pro-Palestine,23,palestinian,1.4101003276684336,
+TF-IDF + logistic regression,logistic regression coefficient,Pro-Palestine,24,µð,1.3944027001033852,
+TF-IDF + logistic regression,logistic regression coefficient,Pro-Palestine,25,will,1.3943188829030635,
+TF-IDF + logistic regression,logistic regression coefficient,Pro-Palestine,26,usa,1.370264391463181,
+TF-IDF + logistic regression,logistic regression coefficient,Pro-Palestine,27,safe,1.317801174294528,
+TF-IDF + logistic regression,logistic regression coefficient,Pro-Palestine,28,zionism,1.31419288713641,
+TF-IDF + logistic regression,logistic regression coefficient,Pro-Palestine,29,apartheid,1.287250906680682,
+TF-IDF + logistic regression,logistic regression coefficient,Pro-Palestine,30,gaza,1.2832837418282113,
+DistilBERT (seed 1),"word occlusion, mean drop in predicted-class probability (500 validation comments)",Neutral,5,agree,0.056037184596061704,10.0
+DistilBERT (seed 1),"word occlusion, mean drop in predicted-class probability (500 validation comments)",Neutral,28,aid,-0.004494500160217285,15.0
+DistilBERT (seed 1),"word occlusion, mean drop in predicted-class probability (500 validation comments)",Neutral,25,attack,0.00154094398021698,8.0
+DistilBERT (seed 1),"word occlusion, mean drop in predicted-class probability (500 validation comments)",Neutral,7,border,0.05534184896028959,13.0
+DistilBERT (seed 1),"word occlusion, mean drop in predicted-class probability (500 validation comments)",Neutral,4,crossing,0.07016997465065547,14.0
+DistilBERT (seed 1),"word occlusion, mean drop in predicted-class probability (500 validation comments)",Neutral,15,days,0.021996110677719116,10.0
+DistilBERT (seed 1),"word occlusion, mean drop in predicted-class probability (500 validation comments)",Neutral,26,did,0.0011300212807125514,9.0
+DistilBERT (seed 1),"word occlusion, mean drop in predicted-class probability (500 validation comments)",Neutral,13,does,0.03058394127421909,9.0
+DistilBERT (seed 1),"word occlusion, mean drop in predicted-class probability (500 validation comments)",Neutral,12,doesn't,0.0314337283372879,10.0
+DistilBERT (seed 1),"word occlusion, mean drop in predicted-class probability (500 validation comments)",Neutral,16,don't,0.018515487511952717,24.0
+DistilBERT (seed 1),"word occlusion, mean drop in predicted-class probability (500 validation comments)",Neutral,1,egypt,0.1058866638561775,29.0
+DistilBERT (seed 1),"word occlusion, mean drop in predicted-class probability (500 validation comments)",Neutral,24,far,0.0025319695472717286,10.0
+DistilBERT (seed 1),"word occlusion, mean drop in predicted-class probability (500 validation comments)",Neutral,27,gaza,-0.004295449290010665,36.0
+DistilBERT (seed 1),"word occlusion, mean drop in predicted-class probability (500 validation comments)",Neutral,19,going,0.010488903522491455,10.0
+DistilBERT (seed 1),"word occlusion, mean drop in predicted-class probability (500 validation comments)",Neutral,29,it's,-0.00525520954813276,14.0
+DistilBERT (seed 1),"word occlusion, mean drop in predicted-class probability (500 validation comments)",Neutral,17,know,0.01451486349105835,16.0
+DistilBERT (seed 1),"word occlusion, mean drop in predicted-class probability (500 validation comments)",Neutral,18,military,0.013283682721001762,14.0
+DistilBERT (seed 1),"word occlusion, mean drop in predicted-class probability (500 validation comments)",Neutral,30,operation,-0.0062598342245275326,11.0
+DistilBERT (seed 1),"word occlusion, mean drop in predicted-class probability (500 validation comments)",Neutral,23,people,0.004503836802073887,35.0
+DistilBERT (seed 1),"word occlusion, mean drop in predicted-class probability (500 validation comments)",Neutral,20,point,0.010455094277858734,8.0
+DistilBERT (seed 1),"word occlusion, mean drop in predicted-class probability (500 validation comments)",Neutral,8,probably,0.05130815505981445,9.0
+DistilBERT (seed 1),"word occlusion, mean drop in predicted-class probability (500 validation comments)",Neutral,3,rafah,0.08397282202645104,101.0
+DistilBERT (seed 1),"word occlusion, mean drop in predicted-class probability (500 validation comments)",Neutral,14,said,0.022523423899774967,23.0
+DistilBERT (seed 1),"word occlusion, mean drop in predicted-class probability (500 validation comments)",Neutral,2,say,0.09455533822377522,12.0
+DistilBERT (seed 1),"word occlusion, mean drop in predicted-class probability (500 validation comments)",Neutral,9,saying,0.0339763934413592,12.0
+DistilBERT (seed 1),"word occlusion, mean drop in predicted-class probability (500 validation comments)",Neutral,21,says,0.008708699183030561,11.0
+DistilBERT (seed 1),"word occlusion, mean drop in predicted-class probability (500 validation comments)",Neutral,11,strip,0.03149842470884323,8.0
+DistilBERT (seed 1),"word occlusion, mean drop in predicted-class probability (500 validation comments)",Neutral,10,think,0.032035501106925636,23.0
+DistilBERT (seed 1),"word occlusion, mean drop in predicted-class probability (500 validation comments)",Neutral,6,war,0.05579574619020734,14.0
+DistilBERT (seed 1),"word occlusion, mean drop in predicted-class probability (500 validation comments)",Neutral,22,way,0.007171040773391724,10.0
+DistilBERT (seed 1),"word occlusion, mean drop in predicted-class probability (500 validation comments)",Pro-Israel,17,aid,0.023524925822303408,21.0
+DistilBERT (seed 1),"word occlusion, mean drop in predicted-class probability (500 validation comments)",Pro-Israel,28,care,0.013291517893473307,12.0
+DistilBERT (seed 1),"word occlusion, mean drop in predicted-class probability (500 validation comments)",Pro-Israel,25,civilian,0.015045565717360553,17.0
+DistilBERT (seed 1),"word occlusion, mean drop in predicted-class probability (500 validation comments)",Pro-Israel,11,civilians,0.03470234792740619,61.0
+DistilBERT (seed 1),"word occlusion, mean drop in predicted-class probability (500 validation comments)",Pro-Israel,15,fighting,0.029012304085951585,13.0
+DistilBERT (seed 1),"word occlusion, mean drop in predicted-class probability (500 validation comments)",Pro-Israel,19,forces,0.020604006946086884,8.0
+DistilBERT (seed 1),"word occlusion, mean drop in predicted-class probability (500 validation comments)",Pro-Israel,1,hamas,0.19754580374468456,264.0
+DistilBERT (seed 1),"word occlusion, mean drop in predicted-class probability (500 validation comments)",Pro-Israel,12,hostages,0.030964030987686582,36.0
+DistilBERT (seed 1),"word occlusion, mean drop in predicted-class probability (500 validation comments)",Pro-Israel,5,idf,0.08884999880919585,37.0
+DistilBERT (seed 1),"word occlusion, mean drop in predicted-class probability (500 validation comments)",Pro-Israel,7,israel,0.0700870516044753,140.0
+DistilBERT (seed 1),"word occlusion, mean drop in predicted-class probability (500 validation comments)",Pro-Israel,4,israel's,0.13932336039013332,9.0
+DistilBERT (seed 1),"word occlusion, mean drop in predicted-class probability (500 validation comments)",Pro-Israel,9,israelis,0.051740272956735944,17.0
+DistilBERT (seed 1),"word occlusion, mean drop in predicted-class probability (500 validation comments)",Pro-Israel,10,jews,0.04673615910790183,11.0
+DistilBERT (seed 1),"word occlusion, mean drop in predicted-class probability (500 validation comments)",Pro-Israel,6,kill,0.0707265168428421,10.0
+DistilBERT (seed 1),"word occlusion, mean drop in predicted-class probability (500 validation comments)",Pro-Israel,23,like,0.016902027130126954,25.0
+DistilBERT (seed 1),"word occlusion, mean drop in predicted-class probability (500 validation comments)",Pro-Israel,18,lot,0.021975211799144745,8.0
+DistilBERT (seed 1),"word occlusion, mean drop in predicted-class probability (500 validation comments)",Pro-Israel,27,oct,0.014176517724990845,8.0
+DistilBERT (seed 1),"word occlusion, mean drop in predicted-class probability (500 validation comments)",Pro-Israel,29,organization,0.012850457429885864,10.0
+DistilBERT (seed 1),"word occlusion, mean drop in predicted-class probability (500 validation comments)",Pro-Israel,21,rafah,0.018624500930309297,60.0
+DistilBERT (seed 1),"word occlusion, mean drop in predicted-class probability (500 validation comments)",Pro-Israel,30,right,0.012849174047771254,19.0
+DistilBERT (seed 1),"word occlusion, mean drop in predicted-class probability (500 validation comments)",Pro-Israel,14,rockets,0.03017283148235745,9.0
+DistilBERT (seed 1),"word occlusion, mean drop in predicted-class probability (500 validation comments)",Pro-Israel,20,say,0.01964916695247997,11.0
+DistilBERT (seed 1),"word occlusion, mean drop in predicted-class probability (500 validation comments)",Pro-Israel,22,support,0.017013245158725314,9.0
+DistilBERT (seed 1),"word occlusion, mean drop in predicted-class probability (500 validation comments)",Pro-Israel,3,terror,0.1681098731664511,13.0
+DistilBERT (seed 1),"word occlusion, mean drop in predicted-class probability (500 validation comments)",Pro-Israel,8,terrorist,0.0695327283704982,34.0
+DistilBERT (seed 1),"word occlusion, mean drop in predicted-class probability (500 validation comments)",Pro-Israel,2,terrorists,0.17259677818843297,98.0
+DistilBERT (seed 1),"word occlusion, mean drop in predicted-class probability (500 validation comments)",Pro-Israel,24,that's,0.016306598078120838,11.0
+DistilBERT (seed 1),"word occlusion, mean drop in predicted-class probability (500 validation comments)",Pro-Israel,26,think,0.014840377004523026,19.0
+DistilBERT (seed 1),"word occlusion, mean drop in predicted-class probability (500 validation comments)",Pro-Israel,16,time,0.025656387209892273,14.0
+DistilBERT (seed 1),"word occlusion, mean drop in predicted-class probability (500 validation comments)",Pro-Israel,13,war,0.03073380927781801,37.0
+DistilBERT (seed 1),"word occlusion, mean drop in predicted-class probability (500 validation comments)",Pro-Palestine,24,aid,0.02854559620221456,15.0
+DistilBERT (seed 1),"word occlusion, mean drop in predicted-class probability (500 validation comments)",Pro-Palestine,19,bank,0.03532035814391242,9.0
+DistilBERT (seed 1),"word occlusion, mean drop in predicted-class probability (500 validation comments)",Pro-Palestine,1,bombed,0.3464883416891098,8.0
+DistilBERT (seed 1),"word occlusion, mean drop in predicted-class probability (500 validation comments)",Pro-Palestine,15,bombing,0.06522974642840298,11.0
+DistilBERT (seed 1),"word occlusion, mean drop in predicted-class probability (500 validation comments)",Pro-Palestine,10,children,0.07921410690654408,22.0
+DistilBERT (seed 1),"word occlusion, mean drop in predicted-class probability (500 validation comments)",Pro-Palestine,27,don't,0.019530873745679855,8.0
+DistilBERT (seed 1),"word occlusion, mean drop in predicted-class probability (500 validation comments)",Pro-Palestine,30,family,0.012363294760386149,9.0
+DistilBERT (seed 1),"word occlusion, mean drop in predicted-class probability (500 validation comments)",Pro-Palestine,22,free,0.03307730188736549,13.0
+DistilBERT (seed 1),"word occlusion, mean drop in predicted-class probability (500 validation comments)",Pro-Palestine,18,gaza,0.044292767380559164,43.0
+DistilBERT (seed 1),"word occlusion, mean drop in predicted-class probability (500 validation comments)",Pro-Palestine,6,gazans,0.11698506772518158,10.0
+DistilBERT (seed 1),"word occlusion, mean drop in predicted-class probability (500 validation comments)",Pro-Palestine,5,genocide,0.13306861657362717,13.0
+DistilBERT (seed 1),"word occlusion, mean drop in predicted-class probability (500 validation comments)",Pro-Palestine,26,i'm,0.021562227606773378,10.0
+DistilBERT (seed 1),"word occlusion, mean drop in predicted-class probability (500 validation comments)",Pro-Palestine,11,idf,0.07863697835377284,21.0
+DistilBERT (seed 1),"word occlusion, mean drop in predicted-class probability (500 validation comments)",Pro-Palestine,14,israel,0.06559420447304563,106.0
+DistilBERT (seed 1),"word occlusion, mean drop in predicted-class probability (500 validation comments)",Pro-Palestine,9,israeli,0.08005580441518263,22.0
+DistilBERT (seed 1),"word occlusion, mean drop in predicted-class probability (500 validation comments)",Pro-Palestine,21,killed,0.03328172997994856,22.0
+DistilBERT (seed 1),"word occlusion, mean drop in predicted-class probability (500 validation comments)",Pro-Palestine,16,killing,0.05538851251968971,13.0
+DistilBERT (seed 1),"word occlusion, mean drop in predicted-class probability (500 validation comments)",Pro-Palestine,25,media,0.02755030244588852,8.0
+DistilBERT (seed 1),"word occlusion, mean drop in predicted-class probability (500 validation comments)",Pro-Palestine,20,million,0.03462555631995201,8.0
+DistilBERT (seed 1),"word occlusion, mean drop in predicted-class probability (500 validation comments)",Pro-Palestine,29,native,0.01301942765712738,12.0
+DistilBERT (seed 1),"word occlusion, mean drop in predicted-class probability (500 validation comments)",Pro-Palestine,3,netanyahu,0.17363576342662176,12.0
+DistilBERT (seed 1),"word occlusion, mean drop in predicted-class probability (500 validation comments)",Pro-Palestine,7,occupation,0.11255585153897603,12.0
+DistilBERT (seed 1),"word occlusion, mean drop in predicted-class probability (500 validation comments)",Pro-Palestine,8,palestine,0.11121127247810364,25.0
+DistilBERT (seed 1),"word occlusion, mean drop in predicted-class probability (500 validation comments)",Pro-Palestine,13,palestinian,0.06629211221422468,35.0
+DistilBERT (seed 1),"word occlusion, mean drop in predicted-class probability (500 validation comments)",Pro-Palestine,12,palestinians,0.06783322032008852,56.0
+DistilBERT (seed 1),"word occlusion, mean drop in predicted-class probability (500 validation comments)",Pro-Palestine,17,support,0.050924986600875854,8.0
+DistilBERT (seed 1),"word occlusion, mean drop in predicted-class probability (500 validation comments)",Pro-Palestine,28,west,0.014869161627509377,11.0
+DistilBERT (seed 1),"word occlusion, mean drop in predicted-class probability (500 validation comments)",Pro-Palestine,2,zionist,0.26841174713943317,46.0
+DistilBERT (seed 1),"word occlusion, mean drop in predicted-class probability (500 validation comments)",Pro-Palestine,4,zionists,0.13881287723779678,8.0
+DistilBERT (seed 1),"word occlusion, mean drop in predicted-class probability (500 validation comments)",Pro-Palestine,23,zone,0.030431338331916115,11.0

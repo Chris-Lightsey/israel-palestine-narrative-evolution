@@ -1,0 +1,18 @@
+# Raw and derived comment text, trained models and embeddings are never committed
+data/
+models/
+embeddings/
+results/private/
+results/error_examples_distilbert.csv
+
+# Python and Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.pt
+*.npy
+
+# Local files
+.env
+.DS_Store
+Thumbs.db
